@@ -287,3 +287,21 @@ test_that("is_cuid2 works", {
   expect_false(is_cuid2("abc")) # too short
   expect_false(is_cuid2(strrep("a", 33L))) # too long
 })
+
+test_that("is_url works", {
+  skip_if_not_installed("curl")
+
+  expect_true(is_url("https://example.com"))
+  expect_true(is_url("http://localhost:8080/path?q=1#frag"))
+  expect_true(is_url("ftp://files.example.org/a.txt"))
+  expect_true(is_url("https://user:pw@example.com"))
+
+  expect_false(is_url("example.com")) # no scheme
+  expect_false(is_url("not a url"))
+  expect_false(is_url("https://")) # no host
+  expect_false(is_url("http://exa mple.com")) # space in host
+  expect_false(is_url(""))
+  expect_false(is_url(NA_character_))
+  expect_false(is_url(1L))
+  expect_false(is_url(c("https://a.com", "https://b.com"))) # not a single string
+})
