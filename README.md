@@ -5,13 +5,13 @@
 
 <!-- badges: start -->
 
-[![R-CMD-check](https://github.com/m-muecke/checkstring/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/m-muecke/checkstring/actions/workflows/R-CMD-check.yaml)
-[![Codecov test
-coverage](https://codecov.io/gh/m-muecke/checkstring/graph/badge.svg)](https://app.codecov.io/gh/m-muecke/checkstring)
 [![CRAN
 status](https://www.r-pkg.org/badges/version/checkstring)](https://CRAN.R-project.org/package=checkstring)
 [![R-universe
 version](https://m-muecke.r-universe.dev/checkstring/badges/version)](https://m-muecke.r-universe.dev/checkstring)
+[![R-CMD-check](https://github.com/m-muecke/checkstring/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/m-muecke/checkstring/actions/workflows/R-CMD-check.yaml)
+[![Codecov test
+coverage](https://codecov.io/gh/m-muecke/checkstring/graph/badge.svg)](https://app.codecov.io/gh/m-muecke/checkstring)
 <!-- badges: end -->
 
 The goal of checkstring is to provide string format validation functions
@@ -63,9 +63,9 @@ is_iban("GB29NWBK60161331926819")
 
 ## Related work
 
-- [checkmate](https://github.com/mllg/checkmate): Fast and versatile
+- [checkmate](https://CRAN.R-project.org/package=checkmate): Fast and versatile
   argument checks for R
-- [figir](https://github.com/philaris/figir): Check validity of FIGI,
+- [figir](https://CRAN.R-project.org/package=figir): Check validity of FIGI,
   CUSIP, ISIN, SEDOL
-- [libbib](https://github.com/NYPL-Research/libbib): Validate and normalize ISBN,
+- [libbib](https://CRAN.R-project.org/package=libbib): Validate and normalize ISBN,
   ISSN, LCCN
